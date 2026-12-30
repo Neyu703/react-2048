@@ -1,10 +1,12 @@
 # react-2048
 
+> **This repository has moved to [Neyu703/2048](https://github.com/Neyu703/2048/tree/develop/react),** together with
+> the other two versions and the whole history. Play at https://neyu703.github.io/2048/react/.
+> The issues stay here to read.
+
 2048 in React and TypeScript, with Redux and SCSS. It plays exactly like
 [rust-2048](https://github.com/Neyu703/rust-2048) and
 [blood-2048](https://github.com/Neyu703/blood-2048), so the three can race each other.
-
-**Play: https://neyu703.github.io/react-2048/**
 
 |                                            | Touch         | Key                |
 | ------------------------------------------ | ------------- | ------------------ |

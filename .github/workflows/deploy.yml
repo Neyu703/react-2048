@@ -1,3 +1,4 @@
+# The game lives in https://github.com/Neyu703/2048 now; this only publishes the redirect.
 name: Deploy to GitHub Pages
 
 on:
@@ -13,26 +14,18 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  site:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v6
-        with:
-          node-version: 22
-      - run: corepack enable
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm check
-      - run: pnpm test
-      - run: pnpm build
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: dist
+          path: redirect
 
   deploy:
-    needs: build
+    needs: site
     runs-on: ubuntu-24.04
     permissions:
       pages: write
